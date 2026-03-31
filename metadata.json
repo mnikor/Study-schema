@@ -1,0 +1,5 @@
+{
+  "name": "Clinical Schema AI",
+  "description": "Generate beautiful, editable clinical study diagrams and schemas from protocols or descriptions using Gemini AI.",
+  "requestFramePermissions": []
+}
